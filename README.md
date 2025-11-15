@@ -2,6 +2,8 @@
 
 A full-stack web application that connects pet shelters with potential adopters, making the pet adoption process easier and more efficient.
 
+**Developer**: Nandan R K
+
 ## Features
 
 - **User Authentication**: Secure registration and login system
@@ -138,6 +140,10 @@ The application will open at `http://localhost:3000` and the API will run on `ht
 
 This project is open source and available under the MIT License.
 
+## Developer
+
+**Nandan R K**
+
 ## Contact
 
-For any inquiries or support, please use the contact form in the application.
+For any inquiries or support, please use the contact form in the application or reach out to the developer.
